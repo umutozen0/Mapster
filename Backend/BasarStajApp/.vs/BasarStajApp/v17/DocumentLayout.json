@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\models\\dtos\\pointdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\models\\dtos\\pointdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\services\\efobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\services\\efobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\models\\data\\pointrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\models\\data\\pointrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\services\\adonetobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\services\\adonetobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\services\\iobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\services\\iobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\services\\staticlistobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\services\\staticlistobjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\repository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\repository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\models\\entity\\mygeometry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\models\\entity\\mygeometry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\models\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\converters\\geometrywktjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\converters\\geometrywktjsonconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\controllers\\pointcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\controllers\\pointcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\resources\\messages.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\resources\\messages.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|c:\\users\\umut\u00F6zen\\source\\repos\\basarstajapp\\basarstajapp\\basarstajapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A376A137-C0E4-4B1E-B7AC-6D52910E88BC}|BasarStajApp\\BasarStajApp.csproj|solutionrelative:basarstajapp\\basarstajapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IObjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\IObjectService.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Services\\IObjectService.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\IObjectService.cs",
+              "RelativeToolTip": "BasarStajApp\\Services\\IObjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:35:05.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PointRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Data\\PointRepository.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Models\\Data\\PointRepository.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Data\\PointRepository.cs",
+              "RelativeToolTip": "BasarStajApp\\Models\\Data\\PointRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T09:15:16.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EFObjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\EFObjectService.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Services\\EFObjectService.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\EFObjectService.cs",
+              "RelativeToolTip": "BasarStajApp\\Services\\EFObjectService.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAQwOUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:24:40.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PointDto.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Dtos\\PointDto.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Models\\Dtos\\PointDto.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Dtos\\PointDto.cs",
+              "RelativeToolTip": "BasarStajApp\\Models\\Dtos\\PointDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T09:44:30.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ADONetObjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\ADONetObjectService.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Services\\ADONetObjectService.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\ADONetObjectService.cs",
+              "RelativeToolTip": "BasarStajApp\\Services\\ADONetObjectService.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAAKYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T22:24:30.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StaticListObjectService.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\StaticListObjectService.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Services\\StaticListObjectService.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Services\\StaticListObjectService.cs",
+              "RelativeToolTip": "BasarStajApp\\Services\\StaticListObjectService.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAA0wKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:38:58.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Repository\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "BasarStajApp\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:21:39.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Repository\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\IUnitOfWork.cs",
+              "RelativeToolTip": "BasarStajApp\\Repository\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:22:13.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Repository\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\IGenericRepository.cs",
+              "RelativeToolTip": "BasarStajApp\\Repository\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:21:17.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Repository\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "BasarStajApp\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T10:20:33.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MyGeometry.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Entity\\MyGeometry.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Models\\Entity\\MyGeometry.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Entity\\MyGeometry.cs",
+              "RelativeToolTip": "BasarStajApp\\Models\\Entity\\MyGeometry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T12:58:21.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "BasarStajApp\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T07:55:19.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GeometryWktJsonConverter.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Converters\\GeometryWktJsonConverter.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Converters\\GeometryWktJsonConverter.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Converters\\GeometryWktJsonConverter.cs",
+              "RelativeToolTip": "BasarStajApp\\Converters\\GeometryWktJsonConverter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T06:32:37.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Models\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Models\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "BasarStajApp\\Models\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T09:16:00.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PointController.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Controllers\\PointController.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Controllers\\PointController.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Controllers\\PointController.cs",
+              "RelativeToolTip": "BasarStajApp\\Controllers\\PointController.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAmwKYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:06:07.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\appsettings.json",
+              "RelativeDocumentMoniker": "BasarStajApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\appsettings.json",
+              "RelativeToolTip": "BasarStajApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T10:30:24.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Messages.resx",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Resources\\Messages.resx",
+              "RelativeDocumentMoniker": "BasarStajApp\\Resources\\Messages.resx",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Resources\\Messages.resx",
+              "RelativeToolTip": "BasarStajApp\\Resources\\Messages.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-20T08:39:18.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Program.cs",
+              "RelativeDocumentMoniker": "BasarStajApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\Program.cs",
+              "RelativeToolTip": "BasarStajApp\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T07:36:35.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BasarStajApp.csproj",
+              "DocumentMoniker": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\BasarStajApp.csproj",
+              "RelativeDocumentMoniker": "BasarStajApp\\BasarStajApp.csproj",
+              "ToolTip": "C:\\Users\\Umut\u00D6ZEN\\source\\repos\\BasarStajApp\\BasarStajApp\\BasarStajApp.csproj",
+              "RelativeToolTip": "BasarStajApp\\BasarStajApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T06:17:19.014Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
